@@ -76,10 +76,8 @@ stopped instead of starting it over (principle 15).
    bash scripts/run_antigravity.sh <slug> --model <id>
    ```
 
-   Launch it, then end your turn. Claude Code wakes you automatically when the
-   command exits, with its output. Never run `sleep`, `until` or `while` loops,
-   or repeated status checks, to watch agy: polling cost about $24 in 14 days
-   and adds nothing. Do not start a second round while one is still running.
+   Launch it with `run_in_background: true` and end your turn; you are woken
+   with its output when it exits. Start the next round after that.
 
    The script validates the model against `agy models` and falls through to
    other models - preferring a different family - if agy itself fails to run.
