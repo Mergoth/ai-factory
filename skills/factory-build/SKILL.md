@@ -76,8 +76,8 @@ stopped instead of starting it over (principle 15).
    bash scripts/run_antigravity.sh <slug> --model <id>
    ```
 
-   You are re-invoked when it exits. Do not poll in a tight loop, and do not
-   start a second round while one is still running.
+   Launch it with `run_in_background: true` and end your turn; you are woken
+   with its output when it exits. Start the next round after that.
 
    The script validates the model against `agy models` and falls through to
    other models - preferring a different family - if agy itself fails to run.
