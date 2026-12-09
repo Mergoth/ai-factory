@@ -35,8 +35,8 @@ caveman: four heads read code alone. then one head joins them. write why, not ho
    what the instruction actually landed as.
 
 4. **Run them all in parallel, blind.** One message, one `Agent` call per
-   persona, `subagent_type: "Explore"` — read-only, so a persona cannot edit code
-   even by accident. Never run them in sequence: the whole point is that they do
+   persona, `subagent_type: "Explore"`, `model: "sonnet"` — read-only, so a persona
+   cannot edit code even by accident. (Reconciliation stays on the main model.) Never run them in sequence: the whole point is that they do
    not see each other's answers, and sequential runs converge on the first one.
 
    Each prompt contains, in this order:
